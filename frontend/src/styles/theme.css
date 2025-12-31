@@ -1,0 +1,27 @@
+:root {
+  --color-bg-light: #f9f9f9;
+  --color-bg-dark: #181818;
+  --color-text-light: #222;
+  --color-text-dark: #f9f9f9;
+  --color-primary: #ff4d4f;
+  --color-secondary: #fff;
+  --color-border: #e0e0e0;
+  --border-radius: 8px;
+  --input-bg-light: #fff;
+  --input-bg-dark: #232323;
+  --input-border: #ccc;
+  --transition: 0.2s;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg-light: #181818;
+    --color-bg-dark: #181818;
+    --color-text-light: #f9f9f9;
+    --color-text-dark: #f9f9f9;
+    --color-secondary: #232323;
+    --input-bg-light: #232323;
+    --input-bg-dark: #232323;
+    --input-border: #444;
+  }
+}
